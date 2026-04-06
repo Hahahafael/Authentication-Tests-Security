@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/Security-Locked-green?style=for-the-badge" alt="Security" />
 </p>
 
-> **Projeto Acadêmico:** Desenvolvimento de um sistema de autenticação multicamadas para a disciplina de Segurança de Sistemas (7º Semestre). O foco é a análise de vulnerabilidades em diferentes métodos de armazenamento e a implementação de defesas contra ataques de força bruta.
+> **Projeto Acadêmico:** Desenvolvimento de um sistema de autenticação multicamadas para a disciplina de Segurança (7º Semestre). O foco é a análise de vulnerabilidades em diferentes métodos de armazenamento e a implementação de defesas contra ataques de força bruta.
 
 ---
 
